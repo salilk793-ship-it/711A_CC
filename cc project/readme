@@ -1,0 +1,28 @@
+# Sudoku Solver (CC Project)
+
+A visual Sudoku Solver web application built using HTML, CSS, and JavaScript. This project implements a **Backtracking Algorithm** to solve standard 9x9 Sudoku puzzles and includes a visualizer to see the algorithm in action step-by-step.
+
+Created by **Salil** for a CC Project.
+
+## Features
+
+- **Backtracking Algorithm**: Uses a recursive backtracking approach to efficiently find the solution.
+- **Solve Instantly**: Computes the solution immediately.
+- **Step-by-Step Visualizer**: Watch the backtracking algorithm work in real-time.
+- **Speed Control**: Adjust the speed of the step-by-step visualization using a slider.
+- **New Puzzle Generation**: Load new random Sudoku puzzles.
+- **Live Statistics**: Track the number of attempts, backtracks, and placed numbers as the algorithm runs.
+- **Reset functionality**: Clear the board and start over.
+
+## Technologies Used
+
+- **HTML5**: For the structure and layout of the application.
+- **CSS3**: For styling the grid, controls, and providing visual feedback during the solving process.
+- **JavaScript (Vanilla)**: For the game logic, backtracking algorithm, and DOM manipulation.
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the `index.html` file in any modern web browser.
+3. You can either use the pre-loaded puzzle, generate a "New Puzzle", or manually input your own numbers into the grid.
+4. Click **Solve Instantly** to get the solution immediately, or **Step-by-Step** to watch the algorithm solve it!
